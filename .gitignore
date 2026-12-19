@@ -1,0 +1,4 @@
+output/
+*.zip
+*.xlsx
+__pycache__/
